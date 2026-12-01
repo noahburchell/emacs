@@ -1,4 +1,3 @@
-# -*- mode: snippet -*-
 # name: int main(argc, argv) { ... }
 # key: main
 # --

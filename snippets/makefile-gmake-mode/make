@@ -1,4 +1,3 @@
-# -*- mode: snippet -*-
 # name: make
 # key: make
 # expand-env: ((yas-indent-line 'fixed))
